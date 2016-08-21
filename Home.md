@@ -1,13 +1,15 @@
-Welcome to the le wiki!
+### Welcome to the le wiki!
 
-* Misc
+##### Misc
   * [[Quick Start Guide|QuickStart]]
   * [[Directory Structure|DirectoryStructure]]
-* Front End
+
+##### Front End
   * [[Style Guide|StyleGuide]]
   * [[Color Scheme|ColorScheme]]
   * [[Data Structure|DataStructure]]
-* Back End
+
+##### Back End
   * [[Api|Api]]
   * [[Collection Data Structure|CollectionDataStructure]]
   * [[Word Data Structure|WordDataStructure]]
