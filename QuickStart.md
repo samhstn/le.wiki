@@ -1,4 +1,4 @@
-To get started clone and cd into the repo:
+To get started clone the repo and cd into it:
 
 `git clone https://github.com/shouston3/le.git && cd le`
 
