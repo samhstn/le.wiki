@@ -6,5 +6,5 @@
       eToDCorrectAttempts: n,
       dToECorrectAttempts: n,
       eToDhint: string,
-      dToEhint
+      dToEhint: string
     }
