@@ -1,12 +1,12 @@
 https://cloud.githubusercontent.com/assets/15983736/17875199/46a9002e-68c8-11e6-8052-b9b363376285.png
 
-<?xml version="1.0" encoding="utf-8" ?>
-<!-- SQL XML created by WWW SQL Designer, https://github.com/ondras/wwwsqldesigner/ -->
-<!-- Active URL: http://ondras.zarovi.cz/sql/demo/ -->
-<sql>
-<datatypes db="mysql">
-	<group label="Numeric" color="rgb(238,238,170)">
-		<type label="Integer" length="0" sql="INTEGER" quote=""/>
+    <?xml version="1.0" encoding="utf-8" ?>
+    <!-- SQL XML created by WWW SQL Designer, https://github.com/ondras/wwwsqldesigner/ -->
+    <!-- Active URL: http://ondras.zarovi.cz/sql/demo/ -->
+    <sql>
+    <datatypes db="mysql">
+    	<group label="Numeric" color="rgb(238,238,170)">
+    		<type label="Integer" length="0" sql="INTEGER" quote=""/>
 	 	<type label="TINYINT" length="0" sql="TINYINT" quote=""/>
 	 	<type label="SMALLINT" length="0" sql="SMALLINT" quote=""/>
 	 	<type label="MEDIUMINT" length="0" sql="MEDIUMINT" quote=""/>
@@ -39,63 +39,63 @@ https://cloud.githubusercontent.com/assets/15983736/17875199/46a9002e-68c8-11e6-
 		<type label="SET" length="1" sql="SET" quote=""/>
 		<type label="Bit" length="0" sql="bit" quote=""/>
 	</group>
-</datatypes><table x="335" y="180" name="Collections">
-<row name="user_id" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default><relation table="user" row="user_id" />
-</row>
-<row name="collection_id" null="1" autoincrement="1">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<row name="name" null="1" autoincrement="0">
-<datatype>MEDIUMTEXT</datatype>
-<default>NULL</default></row>
-<key type="PRIMARY" name="">
-<part>collection_id</part>
-</key>
-</table>
-<table x="548" y="182" name="words">
-<row name="collection_id" null="1" autoincrement="1">
-<datatype>INTEGER</datatype>
-<default>NULL</default><relation table="Collections" row="collection_id" />
-</row>
-<row name="english" null="1" autoincrement="0">
-<datatype>MEDIUMTEXT</datatype>
-<default>NULL</default></row>
-<row name="german" null="1" autoincrement="0">
-<datatype>MEDIUMTEXT</datatype>
-<default>NULL</default></row>
-<row name="hintEToD" null="1" autoincrement="0">
-<datatype>MEDIUMTEXT</datatype>
-<default>NULL</default></row>
-<row name="hintDToE" null="1" autoincrement="0">
-<datatype>MEDIUMTEXT</datatype>
-<default>NULL</default></row>
-<row name="eToDAttempts" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<row name="DToEAttempts" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<row name="eToDCorrectAttempts" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<row name="dToECorrectAttempts" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<key type="PRIMARY" name="">
-<part>collection_id</part>
-</key>
-</table>
-<table x="159" y="182" name="user">
-<row name="user_id" null="1" autoincrement="1">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<row name="difficulty" null="1" autoincrement="0">
-<datatype>INTEGER</datatype>
-<default>NULL</default></row>
-<key type="PRIMARY" name="">
-<part>user_id</part>
-</key>
-</table>
-</sql>
+    </datatypes><table x="335" y="180" name="Collections">
+    <row name="user_id" null="1" autoincrement="0">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default><relation table="user" row="user_id" />
+    </row>
+    <row name="collection_id" null="1" autoincrement="1">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default></row>
+    <row name="name" null="1" autoincrement="0">
+    <datatype>MEDIUMTEXT</datatype>
+    <default>NULL</default></row>
+    <key type="PRIMARY" name="">
+    <part>collection_id</part>
+    </key>
+    </table>
+    <table x="548" y="182" name="words">
+    <row name="collection_id" null="1" autoincrement="1">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default><relation table="Collections" row="collection_id" />
+    </row>
+    <row name="english" null="1" autoincrement="0">
+    <datatype>MEDIUMTEXT</datatype>
+    <default>NULL</default></row>
+    <row name="german" null="1" autoincrement="0">
+    <datatype>MEDIUMTEXT</datatype>
+    <default>NULL</default></row>
+    <row name="hintEToD" null="1" autoincrement="0">
+    <datatype>MEDIUMTEXT</datatype>
+    <default>NULL</default></row>
+    <row name="hintDToE" null="1" autoincrement="0">
+    <datatype>MEDIUMTEXT</datatype>
+    <default>NULL</default></row>
+    <row name="eToDAttempts" null="1" autoincrement="0">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default></row>
+    <row name="DToEAttempts" null="1" autoincrement="0">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default></row>
+    <row name="eToDCorrectAttempts" null="1" autoincrement="0">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default></row>
+    <row name="dToECorrectAttempts" null="1" autoincrement="0">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default></row>
+    <key type="PRIMARY" name="">
+    <part>collection_id</part>
+    </key>
+    </table>
+    <table x="159" y="182" name="user">
+    <row name="user_id" null="1" autoincrement="1">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default></row>
+    <row name="difficulty" null="1" autoincrement="0">
+    <datatype>INTEGER</datatype>
+    <default>NULL</default></row>
+    <key type="PRIMARY" name="">
+    <part>user_id</part>
+    </key>
+    </table>
+    </sql>
