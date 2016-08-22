@@ -1,4 +1,4 @@
-### Home view
+#### Home view
 
 Scrollable list of your collections with two buttons at the bottom of Practice and Edit and a button on the top right for general settings/info
 
