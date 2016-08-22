@@ -1,11 +1,11 @@
-GET /collection
-GET /collection/cID
+    GET /collection
+    GET /collection/cID
 
-POST /collection/edit  # create a new collection
-POST /collection/edit/cID  # Edit an existing collection
+    POST /collection/edit  # create a new collection
+    POST /collection/edit/cID  # Edit an existing collection
 
-DELETE /collection/cID  #  Delete a collection
+    DELETE /collection/cID  #  Delete a collection
 
-POST /collection/result/cID  #  Updates a collections results
+    POST /collection/result/cID  #  Updates a collections results
 
-(cID means a collections unique ID)
+    (cID means a collections unique ID)
