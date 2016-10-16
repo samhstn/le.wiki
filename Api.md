@@ -20,6 +20,8 @@ response:
 handlebars redirect` (see handlebars redirect wiki page)
 ```
 
+----
+
 #### `POST: /api/logout` - Logs out a user
 payload:
 ```
@@ -29,6 +31,8 @@ response:
 ```
 handlebars redirect` (see handlebars redirect wiki page)
 ```
+
+----
 
 #### `GET: /api/collection` - Gets all collections
 response:
@@ -45,6 +49,9 @@ response:
   ]
 }
 ```
+
+----
+
 #### `GET: /api/collection/cID`
 response:
 ```
@@ -57,11 +64,21 @@ response:
   ]
 ```
 
+----
+
 #### `POST: /api/collection/edit` - create a new collection
+
+----
 #### `PUT: /api/collection/edit/cID` - Edit an existing collection
+
+----
 
 #### `DELETE: /api/collection/cID` - Delete a collection
 
+----
+
 #### `PUT: /api/collection/result/cID` - Updates a collections results
+
+----
 
 (cID means a collections unique ID)
