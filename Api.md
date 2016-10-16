@@ -32,7 +32,7 @@ response:
 handlebars redirect` (see handlebars redirect wiki page)
 ```
 
-## Any of the below endpoints trigger activity and will update the redis key corresponding to that persons username, inactivity of more than 10 mins (10 mins default, and can be configured via `ACTIVITY_TTL`)
+### Any of the below endpoints trigger activity and will update the redis key corresponding to that persons username, inactivity of more than 10 mins (10 mins default, and can be configured via `ACTIVITY_TTL`)
 
 ----
 
