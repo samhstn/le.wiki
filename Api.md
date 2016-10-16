@@ -77,7 +77,7 @@ response:
 #### `POST: /api/collection/edit` - create a new collection
 payload: 
 ```
-{ collection_name: '<collection_name>' }
+{ collection_name: '<collection_name>', collection_description: '<collection_description>' }
 ```
 (validate that the collection name doesn't currently exist on the client side)
 (Otherwise if the collection name already exists return 400)
@@ -99,6 +99,7 @@ payload:
   collection_id: '<collection_id>',
   updates: {
     collection_name: 'string',
+    collection_description: 'string',
     new_words: [
       {
         ... all word fields required
