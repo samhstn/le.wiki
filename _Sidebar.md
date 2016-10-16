@@ -10,7 +10,5 @@
   * [[Data Structure|DataStructure]]
 * Back End
   * [[Api|Api]]
-  * [[Collection Data Structure|CollectionDataStructure]]
-  * [[Word Data Structure|WordDataStructure]]
   * [[PSQL Database Structure|PSQLDBStructure]]
   * [[Redis Database Structure|RedisDBStructure]]
