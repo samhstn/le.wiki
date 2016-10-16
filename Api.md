@@ -1,4 +1,4 @@
-#### `POST` `/api/register` - Registers a user
+#### `POST: /api/register` - Registers a user
 
 payload:
 ```
@@ -8,8 +8,9 @@ response:
 ```
 handlebars redirect` (see handlebars redirect wiki page)
 ```
+----
 
-#### `POST` `/api/login` - Logs in a user for a configured time specified by `LOGIN_TTL` ( will default to 5 hours)
+#### `POST: /api/login` - Logs in a user for a configured time specified by `LOGIN_TTL` ( will default to 5 hours)
 payload:
 ```
 { username: <username>, password: <password> }
@@ -19,7 +20,7 @@ response:
 handlebars redirect` (see handlebars redirect wiki page)
 ```
 
-#### `POST` `/api/logout` - Logs out a user
+#### `POST: /api/logout` - Logs out a user
 payload:
 ```
 { username: <username> }
@@ -29,7 +30,7 @@ response:
 handlebars redirect` (see handlebars redirect wiki page)
 ```
 
-#### `GET` `/api/collection` - Gets all collections
+#### `GET: /api/collection` - Gets all collections
 response:
 ```
 {
@@ -44,7 +45,7 @@ response:
   ]
 }
 ```
-#### `GET` `/api/collection/cID`
+#### `GET: /api/collection/cID`
 response:
 ```
 {
@@ -56,11 +57,11 @@ response:
   ]
 ```
 
-#### `POST` `/api/collection/edit` - create a new collection
-#### `PUT `/api/collection/edit/cID` - Edit an existing collection
+#### `POST: /api/collection/edit` - create a new collection
+#### `PUT: /api/collection/edit/cID` - Edit an existing collection
 
-#### `DELETE` `/api/collection/cID` - Delete a collection
+#### `DELETE: /api/collection/cID` - Delete a collection
 
-#### `PUT` `/api/collection/result/cID` - Updates a collections results
+#### `PUT: /api/collection/result/cID` - Updates a collections results
 
 (cID means a collections unique ID)
