@@ -32,7 +32,7 @@ response:
 handlebars redirect` (see handlebars redirect wiki page)
 ```
 
-### Any of the below endpoints trigger activity and will update the redis key corresponding to that persons username, inactivity of more than 10 mins (10 mins default, and can be configured via `ACTIVITY_TTL`)
+### NOTE: Any of the below endpoints trigger activity and will update the redis key corresponding to that persons username by resetting the redis ttl, inactivity of more than 10 mins (10 mins default, and can be configured via `ACTIVITY_TTL`)
 
 ----
 
@@ -75,7 +75,6 @@ response:
 ----
 
 #### `POST: /api/collection/edit` - create a new collection
-
 payload: 
 ```
 { collection_name: '<collection_name>' }
@@ -140,7 +139,6 @@ response:
 ----
 
 #### `PUT: /api/collection/result/cID` - Updates a collections results
-
 payload:
 ```
 {
