@@ -74,7 +74,7 @@ response:
 
 ----
 
-#### `POST: /api/collection/edit` - create a new collection
+#### `POST: /api/collection` - create a new collection
 payload: 
 ```
 { collection_name: '<collection_name>', collection_description: '<collection_description>' }
@@ -92,7 +92,7 @@ response:
 
 ----
 
-#### `PUT: /api/collection/edit/{collection_id}` - Edit an existing collection
+#### `PUT: /api/collection/{collection_id}` - Edit an existing collection
 payload:
 ```
 {
@@ -139,7 +139,7 @@ response:
 
 ----
 
-#### `PUT: /api/collection/result/{collection_id}` - Updates a collections results
+#### `PUT: /api/result/{collection_id}` - Updates a collections results
 payload:
 ```
 {
