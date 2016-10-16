@@ -6,11 +6,11 @@ payload:
 ```
 response:
 ```
-handlebars redirect` (see handlebars redirect wiki page)
+handlebars redirect (see handlebars redirect wiki page)
 ```
 ----
 
-#### `POST: /api/login` - Logs in a user for a configured time specified by `LOGIN_TTL` ( will default to 5 hours)
+#### `POST: /api/login` - Logs in a user for a configured time specified by `LOGIN_TTL` (via a cookie, ttl will default to 5 hours)
 payload:
 ```
 { username: <username>, password: <password> }
@@ -31,6 +31,8 @@ response:
 ```
 handlebars redirect` (see handlebars redirect wiki page)
 ```
+
+## Any of the below endpoints trigger activity and will update the redis key corresponding to that persons username, inactivity of more than 10 mins (10 mins default, and can be configured via `ACTIVITY_TTL`)
 
 ----
 
@@ -60,7 +62,13 @@ response:
   collection_name: <name>,
   words: [
     {
-    }
+      direction: <'entode'/'detoen'>,
+      source_word: '<word>',
+      target_words: ['<word>', '<word>', ...],
+      hint: '<hint>',
+      attempts: n,
+      correct_attempts: n
+    }, ...
   ]
 ```
 
@@ -68,16 +76,92 @@ response:
 
 #### `POST: /api/collection/edit` - create a new collection
 
+payload: 
+```
+{ collection_name: '<collection_name>' }
+```
+(validate that the collection name doesn't currently exist on the client side)
+(Otherwise if the collection name already exists return 400)
+
+response:
+```
+{
+  message: 'New collection has been created',
+  info: { created: true }
+}
+```
+
 ----
+
 #### `PUT: /api/collection/edit/cID` - Edit an existing collection
+payload:
+```
+{
+  collection_id: '<collection_id>',
+  updates: {
+    collection_name: 'string',
+    new_words: [
+      {
+        ... all word fields required
+      }, ...
+    ],
+    update_words: [
+      {
+        word_id: {
+          ... fields to update
+        }
+    ],
+    delete_words: ['<word_id>', ...]
+  }
+}
+```
+(updates object keys are not all required)
+(Bad payload will respond with 400 error, ensure to validate on client side)
+
+response:
+```
+{
+  message: 'Collection has been updated',
+  info: { updated: true }
+}
+```
 
 ----
 
 #### `DELETE: /api/collection/cID` - Delete a collection
+response:
+```
+{
+  message: 'Collection has been deleted',
+  info: { deleted: true }
+}
+```
 
 ----
 
 #### `PUT: /api/collection/result/cID` - Updates a collections results
+
+payload:
+```
+{
+  collection_id: '<collection_id>',
+  words: {
+    word_id: {
+      attempts: n,
+      correct_attempts: n,
+      hint: '<hint>'
+    }, ...
+  }
+}
+```
+
+response:
+```
+{
+  message: 'Collection results updated',
+  info: { updated: true }
+}
+```
 
 ----
 
