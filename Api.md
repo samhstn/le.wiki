@@ -54,7 +54,7 @@ response:
 
 ----
 
-#### `GET: /api/collection/cID`
+#### `GET: /api/collection/{collection_id}`
 response:
 ```
 {
@@ -92,7 +92,7 @@ response:
 
 ----
 
-#### `PUT: /api/collection/edit/cID` - Edit an existing collection
+#### `PUT: /api/collection/edit/{collection_id}` - Edit an existing collection
 payload:
 ```
 {
@@ -127,7 +127,7 @@ response:
 
 ----
 
-#### `DELETE: /api/collection/cID` - Delete a collection
+#### `DELETE: /api/collection/{collection_id}` - Delete a collection
 response:
 ```
 {
@@ -138,7 +138,7 @@ response:
 
 ----
 
-#### `PUT: /api/collection/result/cID` - Updates a collections results
+#### `PUT: /api/collection/result/{collection_id}` - Updates a collections results
 payload:
 ```
 {
@@ -163,4 +163,19 @@ response:
 
 ----
 
-(cID means a collections unique ID)
+#### `PUT: /api/settings
+
+payload:
+```
+{
+  decrease_per_hour: n,
+  decrease_per_day: n,
+  correct_answer_increase: n,
+  incorrect_answer_decrease: n
+}
+```
+
+response:
+```
+{ message: 'Settings updated', info: { updated: true } }
+```
