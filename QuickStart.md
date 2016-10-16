@@ -6,6 +6,10 @@ Install the modules:
 
 `npm i`
 
+Run the build:
+
+`npm run build`
+
 Start the server:
 
 `npm start`
