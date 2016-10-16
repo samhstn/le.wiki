@@ -163,7 +163,7 @@ response:
 
 ----
 
-#### `PUT: /api/settings
+#### `PUT: /api/settings` - Updates the user settings
 
 payload:
 ```
