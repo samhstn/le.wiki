@@ -45,6 +45,7 @@ response:
       collection_id:
       {
         collection_name: <coll_name>,
+        collection_description: <coll_description>,
         average_score: <av_score>,
         number_of_words: <no_words>
       }, ...
@@ -60,6 +61,7 @@ response:
 {
   collection_id: <collection_id>,
   collection_name: <name>,
+  collection_description: <coll_description>,
   words: [
     {
       direction: <'entode'/'detoen'>,
