@@ -98,7 +98,6 @@ response:
 payload:
 ```
 {
-  collection_id: '<collection_id>',
   updates: {
     collection_name: 'string',
     collection_description: 'string',
