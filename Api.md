@@ -98,22 +98,20 @@ response:
 payload:
 ```
 {
-  updates: {
-    collection_name: 'string',
-    collection_description: 'string',
-    new_words: [
-      {
-        ... all word fields required
-      }, ...
-    ],
-    update_words: [
-      {
-        word_id: {
-          ... fields to update
-        }
-    ],
-    delete_words: ['<word_id>', ...]
-  }
+  collection_name: 'string',
+  collection_description: 'string',
+  new_words: [
+    {
+      ... all word fields required
+    }, ...
+  ],
+  update_words: [
+    {
+      word_id: {
+        ... fields to update
+      }
+  ],
+  delete_words: ['<word_id>', ...]
 }
 ```
 (updates object keys are not all required)
