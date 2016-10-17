@@ -85,7 +85,7 @@ payload:
 response:
 ```
 {
-  message: 'New collection has been created',
+  message: 'New collection created',
   info: { created: true }
 }
 ```
