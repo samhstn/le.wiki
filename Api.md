@@ -100,12 +100,13 @@ payload:
   collection_description: 'string',
   new_words: [
     {
-      ... all word fields required
+      ... fields to update
     }, ...
   ],
   update_words: {
     [word_id]: {
       ... fields to update
+    }
   },
   delete_words: ['<word_id>', ...]
 }
