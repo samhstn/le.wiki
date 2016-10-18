@@ -40,16 +40,14 @@ handlebars redirect` (see handlebars redirect wiki page)
 response:
 ```
 {
-  collections: [
-    {
-      collection_id:
-      {
-        collection_name: <coll_name>,
-        collection_description: <coll_description>,
-        average_score: <av_score>,
-        number_of_words: <no_words>
-      }, ...
-  ]
+  collections: {
+    [collection_id]: {
+      collection_name: <coll_name>,
+      collection_description: <coll_description>,
+      average_score: <av_score>,
+      number_of_words: <no_words>
+    }, ...
+  }
 }
 ```
 
