@@ -103,12 +103,10 @@ payload:
       ... all word fields required
     }, ...
   ],
-  update_words: [
-    {
-      word_id: {
-        ... fields to update
-      }
-  ],
+  update_words: {
+    [word_id]: {
+      ... fields to update
+  },
   delete_words: ['<word_id>', ...]
 }
 ```
