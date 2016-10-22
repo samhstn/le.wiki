@@ -135,26 +135,15 @@ response:
 
 ----
 
-#### `PUT: /api/result/{collection_id}` - Updates a collections results
-payload:
-```
-{
-  collection_id: '<collection_id>',
-  words: {
-    word_id: {
-      attempts: n,
-      correct_attempts: n,
-      hint: '<hint>'
-    }, ...
-  }
-}
-```
+#### `GET: /api/settings` - Gets a users settings
 
 response:
 ```
 {
-  message: 'Collection results updated',
-  info: { updated: true }
+  decrease_per_hour: n,
+  decrease_per_day: n,
+  correct_answer_increase: n,
+  incorrect_answer_decrease: n
 }
 ```
 
